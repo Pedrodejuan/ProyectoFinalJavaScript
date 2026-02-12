@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrito</title>
+    <link rel="stylesheet" href="css/estilo.css" />
+  </head>
+
+  <body>
+    <article class="container">
+      <h1>Tienda</h1>
+
+      <div class="layout">
+        <!-- Catálogo -->
+        <section>
+          <div id="items"></div>
+        </section>
+
+        <!-- Carrito -->
+        <aside id="carrito">
+          <h4>Carrito</h4>
+
+          <ul id="lista-carrito"></ul>
+
+          <hr />
+
+          <p>Total: <span id="total"></span>€</p>
+
+          <button id="tramitar">Tramitar Pedido</button>
+          <button id="borrar">Vaciar carrito</button>
+        </aside>
+      </div>
+    </article>
+
+    <script src="js/code_carrito.js" defer></script>
+  </body>
+</html>
